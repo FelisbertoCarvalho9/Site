@@ -1,0 +1,9 @@
+{
+  "name": "casa-real-bordados",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node --check site-core.js && node --check script.js && node --check scripts/serve.mjs",
+    "test": "node --test scripts/site-core.test.cjs"
+  }
+}
